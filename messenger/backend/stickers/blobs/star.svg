@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".25"/></filter>
+  <radialGradient id="g" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#ffe07a"/><stop offset="1" stop-color="#ffb627"/></radialGradient>
+</defs>
+
+    <g filter="url(#sh)"><path d="M256 70 C370 70 440 150 440 270 C440 380 360 450 256 450 C150 450 72 382 72 270 C72 150 142 70 256 70Z" fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"/></g>
+    <path d="M256 70 C370 70 440 150 440 270 C440 380 360 450 256 450 C150 450 72 382 72 270 C72 150 142 70 256 70Z" fill="url(#g)"/>
+    <ellipse cx="190" cy="150" rx="46" ry="26" fill="#fff" opacity=".45" transform="rotate(-25 190 150)"/>
+    <path transform="translate(204 250) scale(1.3)" d="M0 -22 L6 -7 L22 -7 L9 3 L14 19 L0 9 L-14 19 L-9 3 L-22 -7 L-6 -7Z" fill="#ffc400" stroke="#2b2b38" stroke-width="3" stroke-linejoin="round"/><path transform="translate(308 250) scale(1.3)" d="M0 -22 L6 -7 L22 -7 L9 3 L14 19 L0 9 L-14 19 L-9 3 L-22 -7 L-6 -7Z" fill="#ffc400" stroke="#2b2b38" stroke-width="3" stroke-linejoin="round"/><path d="M208 312 h96 q0 56 -48 56 q-48 0 -48 -56Z" fill="#2b2b38"/>
+    <path d="M228 352 q28 -22 56 0 q-28 18 -56 0Z" fill="#ff6f8e"/><path transform="translate(90 110) scale(1.2)" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z" fill="#ffd43b" stroke="#fff" stroke-width="4"/><path transform="translate(420 90) scale(1)" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z" fill="#ffd43b" stroke="#fff" stroke-width="4"/><path transform="translate(440 380) scale(0.8)" d="M0 -40 Q6 -6 40 0 Q6 6 0 40 Q-6 6 -40 0 Q-6 -6 0 -40Z" fill="#ffd43b" stroke="#fff" stroke-width="4"/>
+</svg>

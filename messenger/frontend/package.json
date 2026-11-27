@@ -1,0 +1,10 @@
+{
+  "name": "messenger-frontend",
+  "version": "1.0.0",
+  "description": "Фронтенд мессенджера «Пульс» (без сборки, чистый JS)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}

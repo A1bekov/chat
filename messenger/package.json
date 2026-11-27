@@ -1,0 +1,15 @@
+{
+  "name": "puls-messenger",
+  "version": "1.0.0",
+  "description": "Мессенджер «Пульс»: личные чаты, группы, стикеры, реакции. Бэкенд и фронтенд без внешних зависимостей.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node start.js",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend start"
+  }
+}

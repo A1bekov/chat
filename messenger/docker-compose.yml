@@ -1,0 +1,35 @@
+services:
+  backend:
+    image: node:22-alpine
+    working_dir: /app
+    command: node --disable-warning=ExperimentalWarning src/server.js
+    volumes:
+      - ./backend:/app
+      - messenger-data:/app/data
+      - messenger-uploads:/app/uploads
+    environment:
+      PORT: 3000
+      CORS_ORIGIN: "*"
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    command: node server.js
+    volumes:
+      - ./frontend:/app
+    environment:
+      PORT: 5173
+      # Адрес API, каким его видит браузер пользователя
+      API_URL: http://localhost:3000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  messenger-data:
+  messenger-uploads:

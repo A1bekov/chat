@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".25"/></filter>
+  
+</defs>
+
+    <g filter="url(#sh)"><path d="M110 170 L120 60 Q124 40 142 52 L214 108 Q256 98 298 108 L370 52 Q388 40 392 60 L402 170 Q448 230 430 320 Q404 446 256 446 Q108 446 82 320 Q64 230 110 170Z" fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"/></g>
+    <path d="M110 170 L120 60 Q124 40 142 52 L214 108 Q256 98 298 108 L370 52 Q388 40 392 60 L402 170 Q448 230 430 320 Q404 446 256 446 Q108 446 82 320 Q64 230 110 170Z" fill="#ffa94d" stroke="#2b2b38" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M138 80 L196 118 L144 150Z M374 80 L316 118 L368 150Z" fill="#ffd6a8"/>
+    <path d="M226 118 l10 34 M256 110 v38 M286 118 l-10 34" stroke="#2b2b38" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+    <path d="M70 300 l96 -10 M74 340 l94 -24 M442 300 l-96 -10 M438 340 l-94 -24" stroke="#2b2b38" stroke-width="6" stroke-linecap="round"/>
+    <path d="M240 300 h32 l-16 16Z" fill="#ff7a9a" stroke="#2b2b38" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M187.6 232 q21.6 19.8 43.2 0 M281.2 232 q21.6 19.8 43.2 0" stroke="#2b2b38" stroke-width="9.9" fill="none" stroke-linecap="round"/><path d="M202 312 h108 q0 68.4 -54 68.4 q-54 0 -54 -68.4Z" fill="#2b2b38"/>
+    <path d="M225.4 365.2 q30.6 -27 61.2 0 q-30.6 19.8 -61.2 0Z" fill="#ff6f8e"/>
+    <rect x="216.4" y="312" width="79.2" height="12.6" rx="3.6" fill="#fff"/><path d="M190 258 q-12 60 -30 120 h40 q-6 -60 -10 -120Z M322 258 q12 60 30 120 h-40 q6 -60 10 -120Z" fill="#5cc8ff" opacity=".9"/>
+</svg>

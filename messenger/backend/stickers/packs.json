@@ -1,0 +1,200 @@
+[
+  {
+    "id": "blobs",
+    "title": "Колобки",
+    "stickers": [
+      {
+        "id": "hello",
+        "emoji": "👋",
+        "file": "hello.svg"
+      },
+      {
+        "id": "love",
+        "emoji": "😍",
+        "file": "love.svg"
+      },
+      {
+        "id": "lol",
+        "emoji": "😂",
+        "file": "lol.svg"
+      },
+      {
+        "id": "sad",
+        "emoji": "😢",
+        "file": "sad.svg"
+      },
+      {
+        "id": "angry",
+        "emoji": "😡",
+        "file": "angry.svg"
+      },
+      {
+        "id": "wow",
+        "emoji": "😮",
+        "file": "wow.svg"
+      },
+      {
+        "id": "cool",
+        "emoji": "😎",
+        "file": "cool.svg"
+      },
+      {
+        "id": "sleep",
+        "emoji": "😴",
+        "file": "sleep.svg"
+      },
+      {
+        "id": "wink",
+        "emoji": "😉",
+        "file": "wink.svg"
+      },
+      {
+        "id": "party",
+        "emoji": "🥳",
+        "file": "party.svg"
+      },
+      {
+        "id": "ok",
+        "emoji": "👍",
+        "file": "ok.svg"
+      },
+      {
+        "id": "hmm",
+        "emoji": "🤔",
+        "file": "hmm.svg"
+      },
+      {
+        "id": "nervous",
+        "emoji": "😅",
+        "file": "nervous.svg"
+      },
+      {
+        "id": "kiss",
+        "emoji": "😘",
+        "file": "kiss.svg"
+      },
+      {
+        "id": "dead",
+        "emoji": "😵",
+        "file": "dead.svg"
+      },
+      {
+        "id": "star",
+        "emoji": "🤩",
+        "file": "star.svg"
+      }
+    ]
+  },
+  {
+    "id": "cats",
+    "title": "Котики",
+    "stickers": [
+      {
+        "id": "hi",
+        "emoji": "😺",
+        "file": "hi.svg"
+      },
+      {
+        "id": "love",
+        "emoji": "😻",
+        "file": "love.svg"
+      },
+      {
+        "id": "lol",
+        "emoji": "😹",
+        "file": "lol.svg"
+      },
+      {
+        "id": "cry",
+        "emoji": "😿",
+        "file": "cry.svg"
+      },
+      {
+        "id": "angry",
+        "emoji": "😾",
+        "file": "angry.svg"
+      },
+      {
+        "id": "shock",
+        "emoji": "🙀",
+        "file": "shock.svg"
+      },
+      {
+        "id": "cool",
+        "emoji": "😼",
+        "file": "cool.svg"
+      },
+      {
+        "id": "sleep",
+        "emoji": "😪",
+        "file": "sleep.svg"
+      },
+      {
+        "id": "kiss",
+        "emoji": "😽",
+        "file": "kiss.svg"
+      },
+      {
+        "id": "ok",
+        "emoji": "👍",
+        "file": "ok.svg"
+      }
+    ]
+  },
+  {
+    "id": "words",
+    "title": "Фразы",
+    "stickers": [
+      {
+        "id": "privet",
+        "emoji": "👋",
+        "file": "privet.svg"
+      },
+      {
+        "id": "spasibo",
+        "emoji": "🙏",
+        "file": "spasibo.svg"
+      },
+      {
+        "id": "ok",
+        "emoji": "👌",
+        "file": "ok.svg"
+      },
+      {
+        "id": "haha",
+        "emoji": "😂",
+        "file": "haha.svg"
+      },
+      {
+        "id": "love",
+        "emoji": "❤️",
+        "file": "love.svg"
+      },
+      {
+        "id": "poka",
+        "emoji": "👋",
+        "file": "poka.svg"
+      },
+      {
+        "id": "wait",
+        "emoji": "⏳",
+        "file": "wait.svg"
+      },
+      {
+        "id": "yes",
+        "emoji": "✅",
+        "file": "yes.svg"
+      },
+      {
+        "id": "no",
+        "emoji": "❌",
+        "file": "no.svg"
+      },
+      {
+        "id": "gn",
+        "emoji": "🌙",
+        "file": "gn.svg"
+      }
+    ]
+  }
+]

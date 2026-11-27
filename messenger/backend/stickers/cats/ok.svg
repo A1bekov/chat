@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".25"/></filter>
+  
+</defs>
+
+    <g filter="url(#sh)"><path d="M110 170 L120 60 Q124 40 142 52 L214 108 Q256 98 298 108 L370 52 Q388 40 392 60 L402 170 Q448 230 430 320 Q404 446 256 446 Q108 446 82 320 Q64 230 110 170Z" fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"/></g>
+    <path d="M110 170 L120 60 Q124 40 142 52 L214 108 Q256 98 298 108 L370 52 Q388 40 392 60 L402 170 Q448 230 430 320 Q404 446 256 446 Q108 446 82 320 Q64 230 110 170Z" fill="#ffa94d" stroke="#2b2b38" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M138 80 L196 118 L144 150Z M374 80 L316 118 L368 150Z" fill="#ffd6a8"/>
+    <path d="M226 118 l10 34 M256 110 v38 M286 118 l-10 34" stroke="#2b2b38" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/>
+    <path d="M70 300 l96 -10 M74 340 l94 -24 M442 300 l-96 -10 M438 340 l-94 -24" stroke="#2b2b38" stroke-width="6" stroke-linecap="round"/>
+    <path d="M240 300 h32 l-16 16Z" fill="#ff7a9a" stroke="#2b2b38" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="209.2" cy="232" rx="14.4" ry="19.8" fill="#2b2b38"/><circle cx="214.6" cy="223.9" r="5.4" fill="#fff"/>
+    <path d="M281.2 236 q21.6 -23.400000000000002 43.2 0" stroke="#2b2b38" stroke-width="10.8" fill="none" stroke-linecap="round"/><path d="M220 322 q36 27 72 0" stroke="#2b2b38" stroke-width="9.9" fill="none" stroke-linecap="round"/>
+    <path d="M259.6 334.6 q1.8 36 21.6 32.4 q16.2 -3.6 7.2 -39.6Z" fill="#ff6f8e" stroke="#2b2b38" stroke-width="5.4" stroke-linejoin="round"/><g transform="translate(372 340) rotate(-12)">
+    <rect x="-46" y="-6" width="40" height="78" rx="10" fill="#4d8bff" stroke="#2b2b38" stroke-width="7"/>
+    <path d="M-6 -6 q14 -6 20 -30 q6 -28 22 -24 q16 4 10 34 l-4 20 h44 q22 0 18 22 l-10 48 q-4 18 -24 18 h-76Z" fill="#ffcf7a" stroke="#2b2b38" stroke-width="7" stroke-linejoin="round"/></g>
+</svg>

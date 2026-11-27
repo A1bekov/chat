@@ -1,0 +1,15 @@
+{
+  "name": "messenger-backend",
+  "version": "1.0.0",
+  "description": "Бэкенд мессенджера: REST API + WebSocket + SQLite",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/server.js",
+    "stickers": "node scripts/gen-stickers.js"
+  }
+}
